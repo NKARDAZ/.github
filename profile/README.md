@@ -10,9 +10,9 @@ Projects hosted here may vary in scope, technology and purpose, each having its 
 
 A few examples of projects hosted under NKARDAZ:
 
+- **[Arknights: Endfield Theme](https://github.com/NKARDAZ/Arknights-Endfield-Theme)** — a fan-made theme inspired by Arknights: Endfield.
 - **[Typography](https://github.com/NKARDAZ/typography-core)** — a family of composable packages for typography and text processing in web development.
 - **[Secure Delete Interface](https://github.com/NKARDAZ/SDeleteGUI)** — a WinUI 3 interface for the Sysinternals SDelete utility, designed for securely deleting files and folders on Windows.
-- **[Arknights: Endfield Theme](https://github.com/NKARDAZ/Arknights-Endfield-Theme)** — a fan-made theme inspired by Arknights: Endfield.
 
 ### Child Branches
 
