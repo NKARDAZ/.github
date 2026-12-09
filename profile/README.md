@@ -1,22 +1,32 @@
 ## Hi there 👋
 
-Welcome to the personal GitHub organization of [Yalla Nkardaz](https://github.com/DemerNkardaz).
+Welcome to the personal GitHub organization of
+[Yalla Nkardaz](https://github.com/DemerNkardaz).
 
-NKARDAZ serves as a central space for my independent projects, experiments and creative work across different fields — from software development and developer tooling to themes, packages and other digital creations.
+NKARDAZ serves as a central space for my independent projects, experiments and
+creative work across different fields — from software development and developer
+tooling to themes, packages and other digital creations.
 
-Projects hosted here may vary in scope, technology and purpose, each having its own identity and development direction. Some are maintained directly within this organization, while others have dedicated project organizations of their own.
+Projects hosted here may vary in scope, technology and purpose, each having its
+own identity and development direction. Some are maintained directly within this
+organization, while others have dedicated project organizations of their own.
 
 ### Project Examples
 
 A few examples of projects hosted under NKARDAZ:
 
-- **[Arknights: Endfield Theme](https://github.com/NKARDAZ/Arknights-Endfield-Theme)** — a fan-made theme inspired by Arknights: Endfield.
-- **[Typography](https://github.com/NKARDAZ/typography-core)** — a family of composable packages for typography and text processing in web development.
-- **[Secure Delete Interface](https://github.com/NKARDAZ/SDeleteGUI)** — a WinUI 3 interface for the Sysinternals SDelete utility, designed for securely deleting files and folders on Windows.
+- **[Arknights: Endfield Theme](https://github.com/NKARDAZ/Arknights-Endfield-Theme)**
+  — a fan-made theme inspired by Arknights: Endfield.
+- **[Typography](https://github.com/NKARDAZ/typography-core)** — a family of
+  composable packages for typography and text processing in web development.
+- **[Secure Delete Interface](https://github.com/NKARDAZ/SDeleteGUI)** — a WinUI
+  3 interface for the Sysinternals SDelete utility, designed for securely
+  deleting files and folders on Windows.
 
 ### Child Branches
 
-Some projects have dedicated GitHub organizations to maintain their own repositories, development workflows and project management.
+Some projects have dedicated GitHub organizations to maintain their own
+repositories, development workflows and project management.
 
 ---
 
@@ -36,7 +46,11 @@ Some projects have dedicated GitHub organizations to maintain their own reposito
     <sub>Lampadion</sub>
   </h3>
 
-  A cross-platform application for Unicode exploration and multilingual text input, combining a curated library of characters and symbols with comprehensive Unicode reference data. It provides configurable keyboard input, Compose sequences, IME-style input methods and extensible language- and script-specific modes.
+A cross-platform application for Unicode exploration and multilingual text
+input, combining a curated library of characters and symbols with comprehensive
+Unicode reference data. It provides configurable keyboard input, Compose
+sequences, IME-style input methods and extensible language- and script-specific
+modes.
 
   <sub>
     • <a href="https://github.com/NKARDAZ/.github/issues/1">Project Overview</a>
@@ -46,6 +60,35 @@ Some projects have dedicated GitHub organizations to maintain their own reposito
     <a href="https://blitz.is/">Blitz</a>,
     <a href="https://github.com/ron-rs/ron">RON</a>,
     <a href="https://projectfluent.org/">Fluent</a>
+    •
+  </sub>
+</div>
+
+---
+
+<div align="left">
+  <a href="https://github.com/archivum-marmoreum">
+    <img
+      src="https://avatars.githubusercontent.com/u/367020067"
+      width="76"
+      align="left"
+      hspace="16"
+    >
+  </a>
+
+  <h3>
+    <a href="https://github.com/archivum-marmoreum">Archīvum Marmoreum</a>
+    <br>
+    <sub>Marble Archive of Projects</sub>
+  </h3>
+
+A curated archive of discontinued, legacy and historical software
+projects, preserving their source code, documentation and development
+history for reference and historical continuity.
+
+  <sub>
+    • <a href="https://github.com/archivum-marmoreum">Browse Archive</a>
+    • Open Source Projects
     •
   </sub>
 </div>
