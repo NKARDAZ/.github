@@ -95,6 +95,35 @@ history for reference and historical continuity.
 
 ---
 
+<div align="left">
+  <a href="https://github.com/Opificium-Cogitationis">
+    <img
+      src="https://avatars.githubusercontent.com/u/367394646"
+      width="76"
+      align="left"
+      hspace="16"
+    >
+  </a>
+
+  <h3>
+    <a href="https://github.com/Opificium-Cogitationis">Opificium Cogitātiōnis</a>
+    <br>
+    <sub>Workshop of Ideas and Experiments</sub>
+  </h3>
+
+An experimental workshop for sketches, prototypes, drafts and exploratory
+software projects, providing a space for ideas in development, technical
+experimentation and concepts yet to take shape.
+
+  <sub>
+    • <a href="https://github.com/Opificium-Cogitationis">Browse Experiments</a>
+    • Experimental Projects
+    •
+  </sub>
+</div>
+
+---
+
 <!--
 
 ## Community & Development Guidelines
